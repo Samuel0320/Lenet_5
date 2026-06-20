@@ -1,0 +1,11 @@
+# 忽略 MNIST 原始資料集
+*.idx3-ubyte
+*.idx1-ubyte
+
+# 忽略編譯出來的執行檔
+*.exe
+lenet_test
+
+# 忽略任何訓練好的權重二進位檔
+*.bin
+*.dat
